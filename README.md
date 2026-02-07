@@ -1,6 +1,6 @@
 # LLM Resume Analyzer & Career Recommendation System
 
-This project is an AI-powered Resume Analyzer that uses Large Language Models (LLMs) and Machine Learning techniques to analyze resumes and recommend suitable career paths.
+This project is a Resume Analyzer that uses Large Language Models (LLMs) and Machine Learning techniques to analyze resumes and recommend suitable career paths.
 
 ## Features
 - Resume parsing from PDF
